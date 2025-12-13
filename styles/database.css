@@ -1,0 +1,171 @@
+/* GLOBAL */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 40px;
+    background-color: cornflowerblue;
+    border: 3px solid gray;
+}
+
+.top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+}
+
+.logo h1 {
+    margin-left: 20px;
+    color: white;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: lightblue;
+}
+
+/* COURSE SECTION */
+.course-section {
+    padding: 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.course-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.course-intro {
+    text-align: center;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.course-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.course-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid #ddd;
+}
+
+.course-card h3 {
+    margin-top: 0;
+}
+
+.course-card pre {
+    background-color: #f0f0f0;
+    padding: 12px;
+    overflow-x: auto;
+    border-radius: 6px;
+}
+
+/* FOOTER */
+.site-footer {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    margin-top: auto;
+}
+
+.footer-container {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    gap: 40px;
+}
+
+.footer-column a {
+    color: #ccc;
+    display: block;
+    text-decoration: none;
+}
+
+.footer-column a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* GitHub Link */
+.github-link a {
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+}
+
+.github-link a:hover {
+    color: cornflowerblue;
+    text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .logo img {
+        height: 90px;
+        width: 90px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .highlights {
+        flex-direction: column;
+        align-items: center;
+    }
+}

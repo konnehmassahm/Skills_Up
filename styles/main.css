@@ -220,6 +220,19 @@ footer p {
     color: #ccc;
 }
 
+/* GitHub Link */
+.github-link a {
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+}
+
+.github-link a:hover {
+    color: cornflowerblue;
+    text-decoration: underline;
+}
+
 /* RESPONSIVE */
 @media (max-width: 768px) {
     nav {

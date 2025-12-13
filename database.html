@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="Database Course at Skills Up">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./styles/normalize.css">
+        <link rel="stylesheet" href="./styles/database.css">
+        <title>Skills Up</title>
+    </head>
+
+    <body>
+
+        <header>
+            <div class="top-row">
+                <div class="logo">
+                    <img src="./images/Logo.jpg" alt="Skills Up Logo">
+                    <h1>Skills Up</h1>
+                </div>
+            </div>
+
+            <nav>
+                <a href="./index.html">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./course.html" class="active">Courses</a>
+                <a href="./gallery.html">Gallery</a>
+                <a href="./contact.html">Contact Us</a>
+                <a href="./faq.html">FAQ</a>
+            </nav>
+        </header>
+
+        <section class="course-section">
+            <h2>Database Fundamentals Course</h2>
+            <p class="course-intro">
+                This course introduces students to database concepts, relational database design,
+                and SQL (Structured Query Language). It is ideal for beginners who want to manage,
+                store, and retrieve data efficiently.
+            </p>
+
+            <div class="course-content">
+
+                <article class="course-card">
+                    <h3>What You Will Learn</h3>
+                    <ul>
+                        <li>What databases are and why they are important</li>
+                        <li>Relational database concepts</li>
+                        <li>Primary keys and foreign keys</li>
+                        <li>Basic to advanced SQL queries</li>
+                        <li>Data normalization</li>
+                    </ul>
+                </article>
+
+                <article class="course-card">
+                    <h3>Tools & Technologies</h3>
+                    <p>This course focuses on industry-standard tools such as:</p>
+                    <ul>
+                        <li>MySQL</li>
+                        <li>PostgreSQL</li>
+                        <li>SQLite</li>
+                        <li>phpMyAdmin</li>
+                    </ul>
+                </article>
+
+                <article class="course-card">
+                    <h3>Sample SQL Code</h3>
+                    <pre>
+                        CREATE TABLE students (
+                            student_id INT PRIMARY KEY,
+                            first_name VARCHAR(50),
+                            last_name VARCHAR(50),
+                            email VARCHAR(100)
+                        );
+                    </pre>
+                    <p>
+                        The code above creates a <strong>students</strong> table.
+                        <br><br>
+                        <strong>Explanation:</strong>
+                        <ul>
+                            <li><code>CREATE TABLE</code> creates a new table</li>
+                            <li><code>student_id</code> is the primary key</li>
+                            <li><code>VARCHAR</code> stores text values</li>
+                        </ul>
+                    </p>
+                </article>
+
+                <article class="course-card">
+                    <h3>Example Query</h3>
+                    <pre>
+                        SELECT first_name, last_name 
+                        FROM students
+                        WHERE student_id = 1;
+                    </pre>
+                    <p>
+                        This query retrieves the first and last name of the student
+                        whose ID is 1.
+                    </p>
+                </article>
+
+                <article class="course-card">
+                    <h3>External Learning Resources</h3>
+                    <p>Explore more about databases using these trusted resources:</p>
+                    <ul>
+                        <li>
+                            <a href="https://www.w3schools.com/sql/" target="_blank">
+                                W3Schools SQL Tutorial
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.mysql.com/" target="_blank">
+                                MySQL Official Website
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://developer.mozilla.org/en-US/docs/Glossary/Database" target="_blank">
+                                MDN Database Guide
+                            </a>
+                        </li>
+                    </ul>
+                </article>
+
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="footer-container">
+
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <p><strong>Email:</strong>
+                        <a href="mailto:support@skillsup.com">support@skillsup.com</a>
+                    </p>
+                    <p><strong>Phone:</strong> +1 (647) 123-4567</p>
+                    <p><strong>Address:</strong> 123 Skill Street, Brampton City</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Useful Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="course.html">Courses</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Follow Us</h3>
+                    <a href="#">Facebook</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Instagram</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Skills Up. All Rights Reserved</p>
+                <p class="github-link">
+                    <a href="https://github.com/konnehmassahm/Skills_Up" target="_blank">
+                        Visit Our Project on GitHub
+                    </a>
+                </p>
+            </div>
+        </footer>
+
+    </body>
+</html>

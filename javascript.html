@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="JavaScript Course at Skills Up">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./styles/normalize.css">
+        <link rel="stylesheet" href="./styles/javascript.css">
+        <title>Skills Up</title>
+    </head>
+
+    <body>
+
+        <header>
+            <div class="top-row">
+                <div class="logo">
+                    <img src="./images/Logo.jpg" alt="Skills Up Logo">
+                    <h1>Skills Up</h1>
+                </div>
+            </div>
+
+            <nav>
+                <a href="./index.html">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./course.html" class="active">Courses</a>
+                <a href="./gallery.html">Gallery</a>
+                <a href="./contact.html">Contact Us</a>
+                <a href="./faq.html">FAQ</a>
+            </nav>
+        </header>
+
+        <section class="course-section">
+            <h2>JavaScript Fundamentals</h2>
+            <p class="course-intro">
+                This course introduces JavaScript, the programming language of the web.
+                Students will learn how to add logic, interactivity, and dynamic behavior
+                to websites.
+            </p>
+
+            <div class="course-content">
+
+                <article class="course-card">
+                    <h3>What You Will Learn</h3>
+                    <ul>
+                        <li>JavaScript syntax and variables</li>
+                        <li>Data types and operators</li>
+                        <li>Functions and scope</li>
+                        <li>Conditionals and loops</li>
+                        <li>DOM manipulation</li>
+                    </ul>
+                </article>
+
+                <article class="course-card">
+                    <h3>Tools & Concepts</h3>
+                    <ul>
+                        <li>JavaScript (ES6+)</li>
+                        <li>Browser DevTools</li>
+                        <li>DOM & Events</li>
+                        <li>Basic debugging</li>
+                    </ul>
+                </article>
+
+                <article class="course-card">
+                    <h3>JavaScript Variables Example</h3>
+                    <pre>
+                        let userName = "Alex";
+                        let age = 21;
+                        let isStudent = true;
+                    </pre>
+                    <p>
+                        Variables store data values. <code>let</code> is used for values
+                        that can change, while <code>const</code> is used for fixed values.
+                    </p>
+                </article>
+
+                <article class="course-card">
+                    <h3>Loop Example</h3>
+                    <pre>
+                        for (let i = 1; i <= 5; i++) {
+                            console.log("Count:", i);
+                        }
+                    </pre>
+                    <p>
+                        This loop runs 5 times and prints numbers to the console.
+                        Loops are useful for repeating tasks.
+                    </p>
+                </article>
+
+                <article class="course-card">
+                    <h3>DOM Interaction Example</h3>
+                    <pre>
+                        document.getElementById("btn")
+                        .addEventListener("click", function () {
+                            alert("Button clicked!");
+                        });
+                    </pre>
+                    <p>
+                        This code listens for a button click and runs JavaScript
+                        when the event happens.
+                    </p>
+                </article>
+
+                <article class="course-card">
+                    <h3>External Learning Resources</h3>
+                    <ul>
+                        <li>
+                            <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+                                MDN JavaScript Guide
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://javascript.info/" target="_blank">
+                                JavaScript.info
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.w3schools.com/js/" target="_blank">
+                                W3Schools JavaScript Tutorial
+                            </a>
+                        </li>
+                    </ul>
+                </article>
+
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="footer-container">
+
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <p><strong>Email:</strong>
+                        <a href="mailto:support@skillsup.com">support@skillsup.com</a>
+                    </p>
+                    <p><strong>Phone:</strong><a href="#">+1 (647) 123-4567</a></p>
+                    <p><strong>Address:</strong><a href="#">123 Skill Street, Brampton City</a></p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Useful Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="course.html">Courses</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Follow Us</h3>
+                    <a href="#">Facebook</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Instagram</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Skills Up. All Rights Reserved</p>
+                <p class="github-link">
+                    <a href="https://github.com/konnehmassahm/Skills_Up" target="_blank">
+                        Visit Our Project on GitHub
+                    </a>
+                </p>
+            </div>
+        </footer>
+
+    </body>
+</html>

@@ -90,8 +90,6 @@ nav a.active {
     background-color: lightblue;
 }
 
-
-
 /* GALLERY SECTION */
 .gallery-section {
     padding: 40px;
@@ -115,25 +113,11 @@ nav a.active {
 }
 
 /* FOOTER */
-footer {
-    background-color: #333;
-    color: white;
-    padding: 20px;
-    text-align: center;
-    margin-top: auto;
-    flex-shrink: 0;
-}
-
-footer p {
-    margin: 0;
-    color: white;
-}
-
 .site-footer {
     background-color: #333;
     color: white;
-    padding: 10px 0;
-    font-family: Arial, sans-serif;
+    padding: 20px 0;
+    margin-top: auto;
 }
 
 .footer-container {
@@ -163,13 +147,26 @@ footer p {
 }
 
 .footer-column a:hover {
-    color: #ffffff;
+    color: #fff;
 }
 
 .footer-bottom {
     text-align: center;
     margin-top: 20px;
     color: #ccc;
+}
+
+/* GitHub Link */
+.github-link a {
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+}
+
+.github-link a:hover {
+    color: cornflowerblue;
+    text-decoration: underline;
 }
 
 /* RESPONSIVE */
